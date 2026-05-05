@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+venv/
+env/
+.env
+
+# Build outputs
+frontend/dist/
+backend/__pycache__/
+*.pyc
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+.gemini/
+*.log
+
+# Databases
+*.sqlite3
+*.db
